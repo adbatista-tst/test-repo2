@@ -1,20 +1,194 @@
 version: v1.0
-name: sanitize-repro
+name: "QA guard digest"
 agent:
   machine:
-    type: s1-ubuntu-local
-    os_image: ''
-auto_cancel:
-  running:
-    when: 'true'
+    type: f1-standard-2
+    os_image: ubuntu2404
 blocks:
-  - name: repro
+  - name: Run
+    dependencies: []
     task:
-      env_vars:
-        - name: REPRO_MARKER
-          value: findme-12345
       jobs:
-        - name: hold
+        - name: run
           commands:
-            - echo "$SEMAPHORE_JOB_ID"
-            - echo "change"
+            - echo ok
+  - name: F01
+    dependencies: []
+    task:
+      secrets:
+        - name: qa-guard-digest-missing
+      jobs:
+        - name: f
+          commands:
+            - echo never
+  - name: F02
+    dependencies: []
+    task:
+      secrets:
+        - name: qa-guard-digest-missing
+      jobs:
+        - name: f
+          commands:
+            - echo never
+  - name: F03
+    dependencies: []
+    task:
+      secrets:
+        - name: qa-guard-digest-missing
+      jobs:
+        - name: f
+          commands:
+            - echo never
+  - name: F04
+    dependencies: []
+    task:
+      secrets:
+        - name: qa-guard-digest-missing
+      jobs:
+        - name: f
+          commands:
+            - echo never
+  - name: F05
+    dependencies: []
+    task:
+      secrets:
+        - name: qa-guard-digest-missing
+      jobs:
+        - name: f
+          commands:
+            - echo never
+  - name: F06
+    dependencies: []
+    task:
+      secrets:
+        - name: qa-guard-digest-missing
+      jobs:
+        - name: f
+          commands:
+            - echo never
+  - name: F07
+    dependencies: []
+    task:
+      secrets:
+        - name: qa-guard-digest-missing
+      jobs:
+        - name: f
+          commands:
+            - echo never
+  - name: F08
+    dependencies: []
+    task:
+      secrets:
+        - name: qa-guard-digest-missing
+      jobs:
+        - name: f
+          commands:
+            - echo never
+  - name: F09
+    dependencies: []
+    task:
+      secrets:
+        - name: qa-guard-digest-missing
+      jobs:
+        - name: f
+          commands:
+            - echo never
+  - name: F10
+    dependencies: []
+    task:
+      secrets:
+        - name: qa-guard-digest-missing
+      jobs:
+        - name: f
+          commands:
+            - echo never
+  - name: F11
+    dependencies: []
+    task:
+      secrets:
+        - name: qa-guard-digest-missing
+      jobs:
+        - name: f
+          commands:
+            - echo never
+  - name: F12
+    dependencies: []
+    task:
+      secrets:
+        - name: qa-guard-digest-missing
+      jobs:
+        - name: f
+          commands:
+            - echo never
+  - name: F13
+    dependencies: []
+    task:
+      secrets:
+        - name: qa-guard-digest-missing
+      jobs:
+        - name: f
+          commands:
+            - echo never
+  - name: F14
+    dependencies: []
+    task:
+      secrets:
+        - name: qa-guard-digest-missing
+      jobs:
+        - name: f
+          commands:
+            - echo never
+  - name: F15
+    dependencies: []
+    task:
+      secrets:
+        - name: qa-guard-digest-missing
+      jobs:
+        - name: f
+          commands:
+            - echo never
+  - name: F16
+    dependencies: []
+    task:
+      secrets:
+        - name: qa-guard-digest-missing
+      jobs:
+        - name: f
+          commands:
+            - echo never
+  - name: F17
+    dependencies: []
+    task:
+      secrets:
+        - name: qa-guard-digest-missing
+      jobs:
+        - name: f
+          commands:
+            - echo never
+  - name: F18
+    dependencies: []
+    task:
+      secrets:
+        - name: qa-guard-digest-missing
+      jobs:
+        - name: f
+          commands:
+            - echo never
+  - name: F19
+    dependencies: []
+    task:
+      secrets:
+        - name: qa-guard-digest-missing
+      jobs:
+        - name: f
+          commands:
+            - echo never
+  - name: F20
+    dependencies: []
+    task:
+      secrets:
+        - name: qa-guard-digest-missing
+      jobs:
+        - name: f
+          commands:
+            - echo never
